@@ -1,0 +1,12 @@
+Installation is a snap:
+
+<pre>
+config.gem "thoughtbot-factory_girl", :lib => "factory_girl", :source => "http://gems.github.com"
+</pre>
+
+Then:
+
+<pre>
+rake gems:install
+rake gems:unpack
+</pre>
