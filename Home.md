@@ -1,0 +1,1 @@
+Welcome to the factory_girl wiki!
