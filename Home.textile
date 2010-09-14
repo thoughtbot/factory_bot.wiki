@@ -6,6 +6,7 @@ h2. Pages
 
 * [[Usage]]
 * [[Installation]]
+* [[Helpful Links]]
 
 h2. Resources
 
