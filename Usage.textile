@@ -1,0 +1,31 @@
+Add factories to test/factories.rb, spec/factories.rb file, or under a test/factories or spec/factories directory:
+
+<pre>
+Factory.define :user do |f|
+  f.first_name 'John'
+  f.last_name  'Doe'
+end
+
+Factory.define :admin, :parent => :user do |f|
+  f.admin true
+end
+</pre>
+
+Once your factories are define, you can use them in the following ways:
+
+<pre>
+# Saved instance
+user = Factory(:user)
+
+# Unsaved instance
+user = Factory.build(:user)
+
+# Attribute hash
+user_attributes = Factory.attributes_for(:user)
+
+# Stubbed object
+user_stub = Factory.stub(:user)
+
+# Override attributes
+user = Factory(:user, :first_name => 'Joe')
+</pre>
