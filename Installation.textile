@@ -1,7 +1,7 @@
 Installation is a snap (for Rails, you'll want to add this in config/environments/test.rb):
 
 <pre>
-config.gem "factory_girl", :source => "http://gemcutter.org"
+config.gem "factory_girl"
 </pre>
 
 Then:
