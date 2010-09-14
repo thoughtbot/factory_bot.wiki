@@ -5,3 +5,4 @@ Got a helpful link or blog post about factory_girl? Feel free to edit away and a
 * "factory_girl Cheat Sheet":http://cheat.errtheblog.com/s/factory_girl/
 * "Shoulda + Factory_Girl + Webrat for Rails Integration Tests":http://blog.bitmacro.com/2008/11/14/shoulda-factory_girl-webrat
 * "Factory Girl stringify_keys error in Create Test":http://blog.mindtonic.net/factory-girl-stringify_keys-error-in-create-test/
+* "Factory Girl RDocs":http://rdoc.info/projects/thoughtbot/factory_girl
