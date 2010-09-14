@@ -11,7 +11,7 @@ Factory.define :admin, :parent => :user do |f|
 end
 </pre>
 
-Once your factories are define, you can use them in the following ways:
+Once your factories are defined, you can use them in the following ways:
 
 <pre>
 # Saved instance
