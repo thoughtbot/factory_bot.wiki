@@ -1,6 +1,14 @@
-Welcome to the factory_girl wiki!
+<h1 style="background: url('http://thoughtbot.widgetfinger.com/assets/11/original/icon-factorygirl60.gif') no-repeat; padding-left: 65px; height: 70px; padding-top: 12px !important;">factory_girl</h1>
 
-To require this in environment.rb you need to use:
-<pre><code>config.gem "thoughtbot-factory_girl", :lib => "factory_girl", :source => "http://gems.github.com"</code></pre>
+factory_girl allows you to quickly define prototypes for each of your models and ask for instances with properties that are important to the test at hand.
 
- The :lib is important so that rails does't try to require the library with thoughtbot- tacked on the front.
+h2. Pages
+
+* [[Usage]]
+* [[Installation]]
+
+h2. Resources
+
+* "Mailing List":http://groups.google.com/group/factory_girl
+* "RDocs":http://rdoc.info/projects/thoughtbot/factory_girl
+* "Issues":http://github.com/thoughtbot/factory_girl/issues
