@@ -7,6 +7,6 @@ config.gem "factory_girl"
 Then:
 
 <pre>
-rake gems:install
-rake gems:unpack
+rake gems:install RAILS_ENV=test
+rake gems:unpack RAILS_ENV=test
 </pre>
