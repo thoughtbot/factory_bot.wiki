@@ -1,3 +1,7 @@
+h2. Rails 3 Installation:
+See the [[Factory-Girl-Rails gem|https://github.com/thoughtbot/factory_girl_rails]] repo Readme.
+
+h2. Rails 2 Installation:
 Installation is a snap (for Rails, you'll want to add this in config/environments/test.rb):
 
 <pre>
