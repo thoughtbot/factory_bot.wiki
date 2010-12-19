@@ -1,4 +1,8 @@
-Add factories to test/factories.rb (Test::Unit), spec/factories.rb file (RSpec), or under a test/factories or spec/factories directory:
+You can add factories to any of the following places: 
+1) test/factories.rb (Test::Unit)
+2) spec/factories.rb file (RSpec)
+3) under a test/factories
+4) spec/factories directory
 
 <pre>
 Factory.define :user do |f|
