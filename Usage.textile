@@ -24,7 +24,7 @@ user = Factory(:user)
 # Unsaved instance
 user = Factory.build(:user)
 
-# Attribute hash
+# Attribute hash (ignores associations)
 user_attributes = Factory.attributes_for(:user)
 
 # Stubbed object
