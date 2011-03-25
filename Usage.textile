@@ -33,3 +33,23 @@ user_stub = Factory.stub(:user)
 # Override attributes
 user = Factory(:user, :first_name => 'Joe')
 </pre>
+
+*Definition sequencing and associations*
+If you need uniqueness on a field, sequencing comes in handy
+<pre>Factory.sequence :email do |n|
+  "email#{n}@factory.com"
+end
+</pre>
+The sequences can then be used in your other definitions
+<pre>Factory.define :user do |user|
+  user.email { Factory.next(:email) }
+  user.password "foobar"
+  user.password_confirmation "foobar"
+end
+</pre>
+The sequencing also works for associations. The code below will create a new user with the sequenced email from above.
+<pre>Factory.define :post do |post|
+  post.name "Post name"
+  post.association :user
+end
+</pre>
