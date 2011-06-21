@@ -7,6 +7,7 @@ h2. Pages
 * [[Usage]]
 * [[Installation]]
 * [[Helpful Links]]
+* [[How factory_girl interacts with ActiveRecord]]
 
 h2. Resources
 
