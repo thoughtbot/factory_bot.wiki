@@ -1,6 +1,6 @@
 h2. Rails 3 Installation:
 
-See the [[factory_girl_rails|https://github.com/thoughtbot/factory_girl_rails]] repo [[https://github.com/thoughtbot/factory_girl_rails/blob/master/README.md|README]].
+See the [[factory_girl_rails|https://github.com/thoughtbot/factory_girl_rails]] repo [[README|https://github.com/thoughtbot/factory_girl_rails/blob/master/README.md]].
 
 h2. Rails 2 Installation:
 
