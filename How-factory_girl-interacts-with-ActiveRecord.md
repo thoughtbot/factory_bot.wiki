@@ -25,4 +25,15 @@ That’s roughly equivalent to writing the following:
     post.user = user
     post.save!
 
+When has a polymorphic association:
+
+    Factory.define :user do |factory|
+      factory.email "test@example.com"
+    end
+
+    Factory.define :post do |factory|
+      factory.title "Hello"
+      factory.association :author, :factory => :user
+    end
+
 If you’re having trouble getting factory_girl to build an instance as expected, try building your model from rails console using the same attributes. If you can’t build an instance of your factory, neither can factory_girl. Please make sure to try out your models without using factory_girl before filing a factory_girl bug.
