@@ -25,7 +25,7 @@ That’s roughly equivalent to writing the following:
     post.user = user
     post.save!
 
-When has a polymorphic association:
+When it has a polymorphic association:
 
     Factory.define :user do |factory|
       factory.email "test@example.com"
