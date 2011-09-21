@@ -1,7 +1,7 @@
 The Getting_Started documentation to add `require 'factory_girl/step_definitions'` to your features/env.rb file gives you a few glorious step definitions... for free!
 
 ~~~Cucumber
-Given the following wikis exists
+Given the following wikis exist:
 |title|body|
 |First Wiki|Not much|
 |Second Wiki|Some|
