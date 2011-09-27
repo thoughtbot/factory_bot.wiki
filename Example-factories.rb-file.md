@@ -1,6 +1,6 @@
 Here's a sample test/factories.rb:
 
-<pre>
+```ruby
 # Factories
 Factory.define :article do |t|
 	t.association :section # An article belongs to a section
@@ -38,4 +38,4 @@ Factory.sequence :email do |n|
    # randomly select a name from the names array for the email, so you might get "Bob1@somewhere.com"
    "#{names[rand 3]}#{n}@somewhere.com"
 end
-</pre>
+```
