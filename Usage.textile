@@ -4,7 +4,7 @@ You can add factories to any of the following places:
 3) under a test/factories
 4) spec/factories directory
 
-<pre>
+```ruby
 FactoryGirl.define do
   factory :user do
     first_name 'John'
@@ -15,11 +15,11 @@ FactoryGirl.define do
     admin true
   end
 end
-</pre>
+```
 
 Once your factories are defined, you can use them in the following ways:
 
-<pre>
+```ruby
 # Saved instance
 user = Factory(:user)
 
@@ -34,13 +34,13 @@ user_stub = Factory.stub(:user)
 
 # Override attributes
 user = Factory(:user, :first_name => 'Joe')
-</pre>
+```
 
 *Definition sequencing and associations*
 If you need uniqueness on a field, sequencing comes in handy.
 The sequences can then be used in your other definitions
 
-<pre>
+```ruby
 FactoryGirl.define do
   sequence :email do |n|
     "email#{n}@factory.com"
@@ -52,11 +52,11 @@ FactoryGirl.define do
     password_confirmation "foobar"
   end
 end
-</pre>
+```
 
 Sequencing can also be defined within a factory definitions if it will only be used once
 
-<pre>
+```ruby
 FactoryGirl.define do
   factory :user do
     sequence(:email){|n| "email#{n}@factory.com" }
@@ -64,15 +64,15 @@ FactoryGirl.define do
     password_confirmation "foobar"
   end
 end
-</pre>
+```
 
 The sequencing also works for associations. The code below will create a new user with the sequenced email from above.
 
-<pre>
+```ruby
 FactoryGirl.define :post do
   factory :post do
     name "Post name"
     association :user
   end
 end
-</pre>
+```
