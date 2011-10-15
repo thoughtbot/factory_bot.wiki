@@ -1,0 +1,78 @@
+You can add factories to any of the following places: 
+1) test/factories.rb (Test::Unit)
+2) spec/factories.rb file (RSpec)
+3) under a test/factories
+4) spec/factories directory
+
+```ruby
+FactoryGirl.define do
+  factory :user do
+    first_name 'John'
+    last_name  'Doe'
+  end
+
+  factory :admin, :parent => :user do
+    admin true
+  end
+end
+```
+
+Once your factories are defined, you can use them in the following ways:
+
+```ruby
+# Saved instance
+user = Factory(:user)
+
+# Unsaved instance
+user = Factory.build(:user)
+
+# Attribute hash (ignores associations)
+user_attributes = Factory.attributes_for(:user)
+
+# Stubbed object
+user_stub = Factory.stub(:user)
+
+# Override attributes
+user = Factory(:user, :first_name => 'Joe')
+```
+
+*Definition sequencing and associations*
+If you need uniqueness on a field, sequencing comes in handy.
+The sequences can then be used in your other definitions
+
+```ruby
+FactoryGirl.define do
+  sequence :email do |n|
+    "email#{n}@factory.com"
+  end
+
+  factory :user do
+    email { Factory.next(:email) }
+    password "foobar"
+    password_confirmation "foobar"
+  end
+end
+```
+
+Sequencing can also be defined within a factory definitions if it will only be used once
+
+```ruby
+FactoryGirl.define do
+  factory :user do
+    sequence(:email){|n| "email#{n}@factory.com" }
+    password "foobar"
+    password_confirmation "foobar"
+  end
+end
+```
+
+The sequencing also works for associations. The code below will create a new user with the sequenced email from above.
+
+```ruby
+FactoryGirl.define :post do
+  factory :post do
+    name "Post name"
+    association :user
+  end
+end
+```
