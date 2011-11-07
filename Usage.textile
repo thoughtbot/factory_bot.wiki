@@ -54,7 +54,7 @@ FactoryGirl.define do
 end
 ```
 
-Sequencing can also be defined within a factory definitions if it will only be used once
+Sequencing can also be defined within the factory definition.
 
 ```ruby
 FactoryGirl.define do
@@ -62,6 +62,18 @@ FactoryGirl.define do
     sequence(:email){|n| "email#{n}@factory.com" }
     password "foobar"
     password_confirmation "foobar"
+  end
+end
+```
+
+For completeness' sake, we can make _password_confirmation_ match the _password_ by using a block to define its value.
+
+```ruby
+FactoryGirl.define do
+  factory :user do
+    sequence(:email){|n| "email#{n}@factory.com" }
+    password "foobar"
+    password_confirmation {|u| u.password}
   end
 end
 ```
