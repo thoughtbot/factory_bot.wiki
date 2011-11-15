@@ -1,8 +1,8 @@
 You can add factories to any of the following places: 
-1) test/factories.rb (Test::Unit)
-2) spec/factories.rb file (RSpec)
-3) under a test/factories
-4) spec/factories directory
+# <code>test/factories.rb</code> (Test::Unit)
+# <code>spec/factories.rb</code> (RSpec)
+# Under a test/factories/
+# Or spec/factories/
 
 ```ruby
 FactoryGirl.define do
