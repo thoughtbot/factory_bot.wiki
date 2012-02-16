@@ -16,3 +16,16 @@ Then:
 rake gems:install RAILS_ENV=test
 rake gems:unpack RAILS_ENV=test
 </pre>
+
+h2. Padrino Installation 
+
+If you're using rpsec, add to spec/spec_helper.rb
+
+<pre>
+FactoryGirl.definition_file_paths = [
+    File.join(Padrino.root, 'factories'),
+    File.join(Padrino.root, 'test', 'factories'),
+    File.join(Padrino.root, 'spec', 'factories')
+]
+FactoryGirl.find_definitions
+</pre>
