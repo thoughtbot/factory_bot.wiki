@@ -48,7 +48,7 @@ FactoryGirl.define do
   end
 
   factory :user do
-    email { Factory.next(:email) }
+    email
     password "foobar"
     password_confirmation "foobar"
   end
