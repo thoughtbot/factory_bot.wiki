@@ -18,23 +18,31 @@ FactoryGirl.define do
 end
 ```
 
+Make sure to add this to your RSpec configure block:
+
+```ruby
+RSpec.configure do |config|
+  config.include FactoryGirl::Syntax::Methods
+end
+```
+
 Once your factories are defined, you can use them in the following ways:
 
 ```ruby
 # Saved instance
-user = Factory(:user)
+user = create(:user)
 
 # Unsaved instance
-user = Factory.build(:user)
+user = build(:user)
 
 # Attribute hash (ignores associations)
-user_attributes = Factory.attributes_for(:user)
+user_attributes = attributes_for(:user)
 
 # Stubbed object
-user_stub = Factory.stub(:user)
+user_stub = build_stubbed(:user)
 
 # Override attributes
-user = Factory(:user, :first_name => 'Joe')
+user = create(:user, first_name: 'Joe')
 ```
 
 *Definition sequencing and associations*
@@ -60,7 +68,7 @@ Sequencing can also be defined within the factory definition.
 ```ruby
 FactoryGirl.define do
   factory :user do
-    sequence(:email){|n| "email#{n}@factory.com" }
+    sequence(:email) {|n| "email#{n}@factory.com" }
     password "foobar"
     password_confirmation "foobar"
   end
@@ -72,9 +80,9 @@ For completeness' sake, we can make _password_confirmation_ match the _password_
 ```ruby
 FactoryGirl.define do
   factory :user do
-    sequence(:email){|n| "email#{n}@factory.com" }
+    sequence(:email) {|n| "email#{n}@factory.com" }
     password "foobar"
-    password_confirmation {|u| u.password}
+    password_confirmation {|u| u.password }
   end
 end
 ```
@@ -82,10 +90,10 @@ end
 The sequencing also works for associations. The code below will create a new user with the sequenced email from above.
 
 ```ruby
-FactoryGirl.define :post do
+FactoryGirl.define do
   factory :post do
     name "Post name"
-    association :user
+    user
   end
 end
 ```
