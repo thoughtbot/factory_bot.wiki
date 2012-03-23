@@ -2,38 +2,54 @@ When you invoke a factory, factory_girl uses your definitions to compile a list 
 
 As an example, take these factory definitions:
 
-    Factory.define :user do |factory|
-      factory.email "test@example.com"
-    end
+```ruby
+FactoryGirl.define do
+  sequence(:email) {|n| "person-#{n}@example.com" }
 
-    Factory.define :post do |factory|
-      factory.title "Hello"
-      factory.association :user
-    end
+  factory :user do
+    email
+  end
+
+  factory :post do
+    user
+    title "Hello"
+  end
+end
+```
 
 If you call:
 
-    post = Factory(:post)
+```ruby
+post = create(:post)
+```
 
 That’s roughly equivalent to writing the following:
 
-    user = User.new
-    user.email = "test@example.com"
-    user.save!
-    post = Post.new
-    post.title = "Hello"
-    post.user = user
-    post.save!
+```ruby
+user = User.new
+user.email = "person-1@example.com"
+user.save!
+post = Post.new
+post.title = "Hello"
+post.user = user
+post.save!
+```
 
 When it has a polymorphic association:
 
-    Factory.define :user do |factory|
-      factory.email "test@example.com"
-    end
+```ruby
+FactoryGirl.define do
+  sequence(:email) {|n| "person-#{n}@example.com" }
 
-    Factory.define :post do |factory|
-      factory.title "Hello"
-      factory.association :author, :factory => :user
-    end
+  factory :user do
+    email
+  end
+
+  factory :post do
+    association :author, factory: :user
+    title "Hello"
+  end
+end
+```
 
 If you’re having trouble getting factory_girl to build an instance as expected, try building your model from rails console using the same attributes. If you can’t build an instance of your factory, neither can factory_girl. Please make sure to try out your models without using factory_girl before filing a factory_girl bug.
