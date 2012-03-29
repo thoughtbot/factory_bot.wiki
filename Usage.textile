@@ -34,7 +34,7 @@ class ActiveSupport::TestCase
 end
 ```
 
-Make sure to add this your Cucumber:
+Make sure to add this for Cucumber:
 
 ```ruby
 World Factory::Syntax::Methods
