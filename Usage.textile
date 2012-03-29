@@ -26,6 +26,20 @@ RSpec.configure do |config|
 end
 ```
 
+Make sure to add this  for Test::Unit:
+
+```ruby
+class ActiveSupport::TestCase
+  include FactoryGirl::Syntax::Methods
+end
+```
+
+Make sure to add this your Cucumber:
+
+```ruby
+World Factory::Syntax::Methods
+```
+
 Once your factories are defined, you can use them in the following ways:
 
 ```ruby
