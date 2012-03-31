@@ -77,6 +77,11 @@ FactoryGirl.define do
 end
 ```
 
+Or you can use the generated above email sequence in any place of your code:
+```ruby
+new_email = FactoryGirl.generate(:email)
+```
+
 Sequencing can also be defined within the factory definition.
 
 ```ruby
