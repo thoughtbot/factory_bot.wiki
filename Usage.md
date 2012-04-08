@@ -31,7 +31,7 @@ Make sure to add this for Test::Unit:
       include FactoryGirl::Syntax::Methods
     end
 
-Make sure to add this for Cucumber:
+Make sure to add this for Cucumber (an appropriate place is in the env.rb file):
 
     World FactoryGirl::Syntax::Methods
 
