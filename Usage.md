@@ -1,9 +1,11 @@
+## Defining Factories
+
 You can add factories to any of the following places:
 
 1. test/factories.rb (Test::Unit)
 1. spec/factories.rb (RSpec)
-1. Under a test/factories/
-1. Or spec/factories/
+1. test/factories/*.rb
+1. spec/factories/*.rb
 
 A typical factory file looks like this:
 
@@ -12,10 +14,11 @@ A typical factory file looks like this:
         first_name 'John'
         last_name  'Doe'
         age        { 1 + rand(100) }
-      end
-
-      factory :admin, :parent => :user do
-        admin true
+        
+        # Child of :user factory, since it's in the `factory :user` block
+        factory :admin do
+          admin true
+        end
       end
     end
 
@@ -35,6 +38,8 @@ Make sure to add this for Cucumber (an appropriate place is in the env.rb file):
 
     World FactoryGirl::Syntax::Methods
 
+## Using factories
+
 Once your factories are defined, you can use them in the following ways:
 
     # Saved instance
@@ -52,7 +57,8 @@ Once your factories are defined, you can use them in the following ways:
     # Override attributes
     user = create(:user, first_name: 'Joe')
 
-Definition sequencing and associations
+## Definition sequencing and associations
+
 If you need uniqueness on a field, sequencing comes in handy.
 The sequences can then be used in your other definitions
 
@@ -68,11 +74,11 @@ The sequences can then be used in your other definitions
       end
     end
 
-Or you can use the generated above email sequence in any place of your code:
+Or you can generate an email anywhere in your code:
 
     new_email = FactoryGirl.generate(:email)
 
-Sequencing can also be defined within the factory definition.
+Sequencing can also be defined within the factory definition. This lets you define a sequence that is only incremented when a new user is built or created. Otherwise, `FactoryGirl.generate(:email)` would increment the sequence.
 
     FactoryGirl.define do
       factory :user do
@@ -88,7 +94,7 @@ For completeness’ sake, we can make password_confirmation match the password b
       factory :user do
         sequence(:email) {|n| "email#{n}@factory.com" }
         password "foobar"
-        password_confirmation {|u| u.password }
+        password_confirmation { |u| u.password }
       end
     end
 
