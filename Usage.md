@@ -33,7 +33,7 @@ Make sure to add this for Test::Unit:
 
 Make sure to add this for Cucumber:
 
-    World Factory::Syntax::Methods
+    World FactoryGirl::Syntax::Methods
 
 Once your factories are defined, you can use them in the following ways:
 
