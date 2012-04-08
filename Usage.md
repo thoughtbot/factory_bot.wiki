@@ -57,7 +57,7 @@ Once your factories are defined, you can use them in the following ways:
     # Override attributes
     user = create(:user, first_name: 'Joe')
 
-## Definition sequencing and associations
+## Sequences and associations
 
 If you need uniqueness on a field, sequencing comes in handy.
 The sequences can then be used in your other definitions
