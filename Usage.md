@@ -2,13 +2,14 @@
 
 You can add factories to any of the following places:
 
-1. test/factories.rb (Test::Unit)
-1. spec/factories.rb (RSpec)
-1. test/factories/*.rb
-1. spec/factories/*.rb
+* test/factories.rb (Test::Unit)
+* spec/factories.rb (RSpec)
+* test/factories/*.rb
+* spec/factories/*.rb
 
 A typical factory file looks like this:
 
+```ruby
 FactoryGirl.define do
   factory :user do
     first_name 'John'
@@ -21,6 +22,7 @@ FactoryGirl.define do
     end
   end
 end
+```
 
 Make sure to add this to your RSpec configure block:
 
@@ -112,6 +114,7 @@ FactoryGirl.define do
     password_confirmation { |u| u.password }
   end
 end
+```
 
 The sequencing also works for associations. The code below will create a new user with the sequenced email from above.
 
