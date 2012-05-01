@@ -1,5 +1,6 @@
 Got a helpful link or blog post about factory_girl? Feel free to edit away and add it in.
 
+* [Getting Started](https://github.com/thoughtbot/factory_girl/blob/master/GETTING_STARTED.md)
 * [Example factories.rb file](https://github.com/thoughtbot/factory_girl/wiki/Example-factories.rb-file)
 * [factory_girl Cheat Sheet](http://cheat.errtheblog.com/s/factory_girl/)
 * [Waiting For a Factory Girl](http://robots.thoughtbot.com/post/159807023/waiting-for-a-factory-girl)
