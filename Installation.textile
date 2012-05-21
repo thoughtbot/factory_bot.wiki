@@ -29,3 +29,7 @@ FactoryGirl.definition_file_paths = [
 ]
 FactoryGirl.find_definitions
 </pre>
+
+h2. JRuby Installation
+
+FactoryGirl requires ruby 1.9 compatibility mode.
