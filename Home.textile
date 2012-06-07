@@ -2,12 +2,16 @@
 
 factory_girl allows you to quickly define prototypes for each of your models and ask for instances with properties that are important to the test at hand.
 
-h2. Pages
+h2. Documentation
 
 * [[Usage]]
 * [[Installation]]
+* "Getting Started":https://github.com/thoughtbot/factory_girl/blob/master/GETTING_STARTED.md
+* "Example factories.rb file":https://github.com/thoughtbot/factory_girl/wiki/Example-factories.rb-file
+* "factory_girl Cheat Sheet":http://cheat.errtheblog.com/s/factory_girl
 * [[Helpful Links]]
 * [[How factory_girl interacts with ActiveRecord]]
+* [[Testing all Factories (with RSpec)]]
 
 h2. Resources
 
