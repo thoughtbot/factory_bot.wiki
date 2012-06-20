@@ -1,4 +1,4 @@
-To make sure that you models are valid you can automatically test all your factories with the following code:
+To make sure that your models are valid you can automatically test all of your factories with the following code:
 
 ```ruby
 require 'spec_helper'
