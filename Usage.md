@@ -141,10 +141,12 @@ end
 ```
 
 ```ruby
-factory :user, :aliases => [:sender, :recipient] do
+FactoryGirl.define do
+  factory :user, :aliases => [:sender, :recipient] do
     username
     password 'secret'
     password_confirmation { |u| u.password }
+  end
 end
 ```
 
