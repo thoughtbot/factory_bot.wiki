@@ -126,3 +126,26 @@ FactoryGirl.define do
   end
 end
 ```
+
+## Aliases
+
+For a model that has named associations, you can add an alias to a factory. For instance, consider a private message model that has a sender and recipient association for the user table
+
+```ruby
+factory :user, :aliases => [:sender, :recipient] do
+    username
+    password 'secret'
+    password_confirmation { |u| u.password }
+end
+```
+
+Which then could be used as:
+
+```ruby
+FactoryGirl.define do
+  factory :message do
+    sender
+    recipient
+  end
+end
+```
