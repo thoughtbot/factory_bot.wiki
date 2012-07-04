@@ -27,7 +27,7 @@ FactoryGirl.define do
         comments_count 3
       end
 
-      after_create do |article, evaluator|
+      after(:create) do |article, evaluator|
         FactoryGirl.create_list(:comment, evaluator.comments_count, :article => article)
       end
     end
