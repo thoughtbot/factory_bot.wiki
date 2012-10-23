@@ -127,6 +127,21 @@ FactoryGirl.define do
 end
 ```
 
+If you have a has_and_belongs_to_many relationship (e.g. people to favorite books), you may configure it as follows for person.  Use the same syntax for books:
+
+```ruby
+FactoryGirl.define do
+  factory :person do
+    first_name { 'James' }
+    books {
+      Array(5..10).sample.times.map do
+        FactoryGirl.create(:book) # optionally add traits: FactoryGirl.create(:book, :book_description)
+      end
+    }
+  end
+end
+```
+
 ## Aliases
 
 For a model that has named associations, you can add an alias to a factory. For instance, consider a private message model that has a sender and recipient association for the user table
