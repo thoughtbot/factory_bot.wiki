@@ -1,3 +1,5 @@
+Before reading this wiki page, please see the [getting started](https://github.com/thoughtbot/factory_girl/blob/master/GETTING_STARTED.md) file, which seems to be more up-to-date.
+
 ## Defining Factories
 
 You can add factories to any of the following places:
