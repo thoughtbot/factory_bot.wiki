@@ -9,7 +9,7 @@ describe 'validate FactoryGirl factories' do
       subject { FactoryGirl.build(factory.name) }
 
       it "is valid" do
-        subject.valid?.should be, subject.errors.full_messages
+        subject.should be_valid?, subject.errors.full_messages
       end
     end
   end
