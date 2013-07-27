@@ -17,6 +17,16 @@ rake gems:install RAILS_ENV=test
 rake gems:unpack RAILS_ENV=test
 </pre>
 
+h2. Sinatra Intallation
+
+If you're using rpsec, add to spec/spec_helper.rb
+
+<pre>
+FactoryGirl.definition_file_paths = %w{./factories ./test/factories ./spec/factories}
+FactoryGirl.find_definitions
+</pre>
+
+
 h2. Padrino Installation 
 
 If you're using rpsec, add to spec/spec_helper.rb
