@@ -2,7 +2,7 @@ Here's a sample test/factories.rb:
 
 ```ruby
 FactoryGirl.define do
-  sequence(:email) {|n| "person-#{n}@example.com" }
+  sequence(:email) { |n| "person-#{n}@example.com" }
   sequence(:count)
 
   factory :user do
