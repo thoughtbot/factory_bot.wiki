@@ -14,7 +14,7 @@ FactoryGirl.define do
   end
 
   factory :article do
-    sequence(:title) {|n| "Title #{n}" }
+    sequence(:title) { |n| "Title #{n}" }
     comments_allowed false
     styles           "styles here"
 
@@ -34,7 +34,7 @@ FactoryGirl.define do
   end
 
   factory :page do
-    sequence(:title) {|n| "Page #{n}" }
+    sequence(:title) { |n| "Page #{n}" }
     body             { Forgery::LoremIpsum.paragraphs(5) }
     styles           "styles here"
   end
