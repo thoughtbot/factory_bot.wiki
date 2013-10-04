@@ -13,22 +13,17 @@ FactoryGirl.factories.map(&:name).each do |factory_name|
       end
     end
   end
-end
-```
 
-To additionally test also all your traits, add the following:
-
-```ruby
-...
-    describe 'with trait' do
-      FactoryGirl.factories[factory_name].definition.defined_traits.map(&:name).each do |trait_name|
-        it "is valid with trait #{trait_name}" do
-          factory = build(factory_name, trait_name)
+  describe 'with trait' do
+    FactoryGirl.factories[factory_name].definition.defined_traits.map(&:name).each do |trait_name|
+      it "is valid with trait #{trait_name}" do
+        factory = build(factory_name, trait_name)
           
-          if factory.respond_to?(:valid?)
-            expect(factory).to be_valid, factory.errors.full_messages.join(',')
-          end
+        if factory.respond_to?(:valid?)
+          expect(factory).to be_valid, factory.errors.full_messages.join(',')
         end
       end
     end
+  end
+end
 ```
