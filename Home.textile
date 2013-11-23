@@ -9,6 +9,7 @@ h2. Documentation
 * "Getting Started":https://github.com/thoughtbot/factory_girl/blob/master/GETTING_STARTED.md
 * "Example factories.rb file":https://github.com/thoughtbot/factory_girl/wiki/Example-factories.rb-file
 * "factory_girl Cheat Sheet":http://cheat.errtheblog.com/s/factory_girl [Deprecated syntax]
+* "Factory Girl Cheat Sheet":https://github.com/brennovich/cheat-ruby-sheets/blob/master/factory_girl.md [New Syntax]
 * [[Helpful Links]]
 * [[How factory_girl interacts with ActiveRecord]]
 * [[Testing all Factories (with RSpec)]]
