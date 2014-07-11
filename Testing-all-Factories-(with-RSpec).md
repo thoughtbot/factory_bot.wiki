@@ -1,10 +1,10 @@
 To make sure that your factories are valid you can automatically test all of them with the following code:
 
 ```ruby
-# require `spec_helper` instead if using RSpec 2.x or you're not using rails
+# If using RSpec 2.x, require `spec_helper` instead
 require 'rails_helper' 
 
-# If using RSpec 2.x, you can remove the `RSpec.` from `describe`
+# If using RSpec 2.x, remove `RSpec.`
 RSpec.describe "Factory Girl" do
   FactoryGirl.factories.map(&:name).each do |factory_name|
     describe "#{factory_name} factory" do
