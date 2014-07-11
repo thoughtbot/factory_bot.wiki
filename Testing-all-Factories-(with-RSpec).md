@@ -1,6 +1,8 @@
 To make sure that your factories are valid you can automatically test all of them with:
 
 ```ruby
+# /spec/support/factories_spec.rb
+
 # If using RSpec 2.x, require `spec_helper` instead
 require 'rails_helper' 
 
@@ -9,6 +11,7 @@ RSpec.describe "Factory Girl" do
   FactoryGirl.factories.map(&:name).each do |factory_name|
     describe "#{factory_name} factory" do
 
+      # Test each factory
       it "is valid" do
         factory = FactoryGirl.build(factory_name)
         if factory.respond_to?(:valid?)
@@ -17,6 +20,7 @@ RSpec.describe "Factory Girl" do
         end
       end
 
+      # Test each trait
       FactoryGirl.factories[factory_name].definition.defined_traits.map(&:name).each do |trait_name|
         context "with trait #{trait_name}" do
           it "is valid" do
@@ -30,5 +34,19 @@ RSpec.describe "Factory Girl" do
 
     end
   end
+end
+```
+
+## Guard (optional)
+If you'd like to use [Guard RSpec](https://github.com/guard/guard-rspec) to automatically rerun your factory tests whenever you save a factory:
+```ruby
+# /Guardfile
+guard :rspec, cmd: 'bundle exec rspec' do
+
+  # Watch factories
+  watch(%r{^spec/factories/(.+)\.rb$}) { "spec/support/factories_spec.rb" }
+
+  # ...
+
 end
 ```
