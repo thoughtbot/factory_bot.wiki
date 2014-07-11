@@ -3,7 +3,7 @@ To make sure that your factories are valid you can automatically test all of the
 ```ruby
 # /spec/support/factories_spec.rb
 
-# If using RSpec 2.x, require `spec_helper` instead
+# If using RSpec 2.x (or if not using Rails), require `spec_helper` instead
 require 'rails_helper' 
 
 # If using RSpec 2.x, remove `RSpec.`
