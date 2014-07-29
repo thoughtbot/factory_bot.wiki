@@ -29,7 +29,7 @@ FactoryGirl.find_definitions
 
 h2. Padrino Installation 
 
-If you're using rpsec, add to spec/spec_helper.rb
+If you're using rspec, add to spec/spec_helper.rb
 
 <pre>
 FactoryGirl.definition_file_paths = [
