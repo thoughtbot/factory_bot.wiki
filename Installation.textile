@@ -19,7 +19,7 @@ rake gems:unpack RAILS_ENV=test
 
 h2. Sinatra Intallation
 
-If you're using rpsec, add to spec/spec_helper.rb
+If you're using rspec, add to spec/spec_helper.rb
 
 <pre>
 FactoryGirl.definition_file_paths = %w{./factories ./test/factories ./spec/factories}
