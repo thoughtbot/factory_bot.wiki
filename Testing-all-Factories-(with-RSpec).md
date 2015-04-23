@@ -1,3 +1,5 @@
+**IMPORTANT: This functionality is no longer necessary for newer versions of FactorGirl that now support `FactoryGirl.lint`**
+
 To make sure that your factories are valid you can automatically test all of them with:
 
 ```ruby
