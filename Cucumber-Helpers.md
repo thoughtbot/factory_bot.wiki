@@ -1,3 +1,7 @@
+### Cucumber Support has been deprecated
+More info: [here](https://robots.thoughtbot.com/writing-better-cucumber-scenarios-or-why-were)
+
+
 The Getting_Started documentation to add `require 'factory_girl/step_definitions'` to your features/env.rb file gives you a few glorious step definitions... for free!
 
 ~~~Cucumber
