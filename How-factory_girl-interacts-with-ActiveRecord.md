@@ -4,7 +4,7 @@ As an example, take these factory definitions:
 
 ```ruby
 FactoryGirl.define do
-  sequence(:email) {|n| "person-#{n}@example.com" }
+  sequence(:email) { |n| "person-#{n}@example.com" }
 
   factory :user do
     email
