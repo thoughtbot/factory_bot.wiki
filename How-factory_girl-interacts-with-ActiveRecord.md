@@ -39,7 +39,7 @@ When it has a polymorphic association:
 
 ```ruby
 FactoryGirl.define do
-  sequence(:email) {|n| "person-#{n}@example.com" }
+  sequence(:email) { |n| "person-#{n}@example.com" }
 
   factory :user do
     email
