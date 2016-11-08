@@ -1,3 +1,5 @@
+### [`FactoryGirl.lint`](https://github.com/thoughtbot/factory_girl/blob/master/GETTING_STARTED.md#linting-factories) now exists
+
 **IMPORTANT: This functionality is no longer necessary for newer versions of FactoryGirl that now support `FactoryGirl.lint`**
 
 To make sure that your factories are valid you can automatically test all of them with:
