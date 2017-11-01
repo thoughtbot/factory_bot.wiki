@@ -1,1 +1,1 @@
-See the [getting started](https://github.com/thoughtbot/factory_girl/blob/master/GETTING_STARTED.md) file.
+See the [getting started](https://github.com/thoughtbot/factory_bot/blob/master/GETTING_STARTED.md) file.
