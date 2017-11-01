@@ -16,6 +16,5 @@ h2. Documentation
 
 h2. Resources
 
-* "Mailing List":http://groups.google.com/group/factory_bot
 * "RDocs":http://rdoc.info/projects/thoughtbot/factory_bot
 * "Issues":http://github.com/thoughtbot/factory_bot/issues
