@@ -1,7 +1,7 @@
 Here's a sample test/factories.rb:
 
 ```ruby
-FactoryGirl.define do
+FactoryBot.define do
   sequence(:email) { |n| "person-#{n}@example.com" }
   sequence(:count)
 
@@ -28,7 +28,7 @@ FactoryGirl.define do
       end
 
       after(:create) do |article, evaluator|
-        FactoryGirl.create_list(:comment, evaluator.comments_count, :article => article)
+        FactoryBot.create_list(:comment, evaluator.comments_count, :article => article)
       end
     end
   end
