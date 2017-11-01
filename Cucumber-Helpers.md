@@ -2,7 +2,7 @@
 More info: [here](https://robots.thoughtbot.com/writing-better-cucumber-scenarios-or-why-were)
 
 
-The Getting_Started documentation to add `require 'factory_girl/step_definitions'` to your features/env.rb file gives you a few glorious step definitions... for free!
+The Getting_Started documentation to add `require 'factory_bot/step_definitions'` to your features/env.rb file gives you a few glorious step definitions... for free!
 
 ~~~Cucumber
 Given the following wikis exist:
@@ -24,7 +24,7 @@ Simply creates the wiki factory.
 Given 6 Wikis exists
 ~~~
 
-English lesson: FactoryGirl should make x6 Wiki factories.
+English lesson: FactoryBot should make x6 Wiki factories.
 
 ~~~Cucumber
 Given a Wiki exists with a title of "First Wiki"
