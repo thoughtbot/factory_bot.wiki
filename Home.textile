@@ -1,21 +1,21 @@
-<h1 style="background: url('http://thoughtbot.widgetfinger.com/assets/11/original/icon-factorygirl60.gif') no-repeat; padding-left: 65px; height: 70px; padding-top: 12px !important;">factory_girl</h1>
+<h1 style="background: url('http://thoughtbot.widgetfinger.com/assets/11/original/icon-factorygirl60.gif') no-repeat; padding-left: 65px; height: 70px; padding-top: 12px !important;">factory_bot</h1>
 
-factory_girl allows you to quickly define prototypes for each of your models and ask for instances with properties that are important to the test at hand.
+factory_bot allows you to quickly define prototypes for each of your models and ask for instances with properties that are important to the test at hand.
 
 h2. Documentation
 
 * [[Usage]]
 * [[Installation]]
-* "Getting Started":https://github.com/thoughtbot/factory_girl/blob/master/GETTING_STARTED.md
-* "Example factories.rb file":https://github.com/thoughtbot/factory_girl/wiki/Example-factories.rb-file
-* "factory_girl Cheat Sheet":http://cheat.errtheblog.com/s/factory_girl [Deprecated syntax]
-* "Factory Girl Cheat Sheet":https://github.com/brennovich/cheat-ruby-sheets/blob/master/factory_girl.md [New Syntax]
+* "Getting Started":https://github.com/thoughtbot/factory_bot/blob/master/GETTING_STARTED.md
+* "Example factories.rb file":https://github.com/thoughtbot/factory_bot/wiki/Example-factories.rb-file
+* "factory_bot Cheat Sheet":http://cheat.errtheblog.com/s/factory_bot [Deprecated syntax]
+* "Factory Bot Cheat Sheet":https://github.com/brennovich/cheat-ruby-sheets/blob/master/factory_bot.md [New Syntax]
 * [[Helpful Links]]
-* [[How factory_girl interacts with ActiveRecord]]
+* [[How factory_bot interacts with ActiveRecord]]
 * [[Testing all Factories (with RSpec)]]
 
 h2. Resources
 
-* "Mailing List":http://groups.google.com/group/factory_girl
-* "RDocs":http://rdoc.info/projects/thoughtbot/factory_girl
-* "Issues":http://github.com/thoughtbot/factory_girl/issues
+* "Mailing List":http://groups.google.com/group/factory_bot
+* "RDocs":http://rdoc.info/projects/thoughtbot/factory_bot
+* "Issues":http://github.com/thoughtbot/factory_bot/issues
