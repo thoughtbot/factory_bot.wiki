@@ -16,7 +16,7 @@ h2. Documentation
 
 h2. Resources
 
-* "Stack overflow (factory_girl)":https://stackoverflow.com/search?q=factory_girl
-* "Stack overflow (factory_bot)":https://stackoverflow.com/search?q=factory_bot
+* "Stack overflow - factory_girl":https://stackoverflow.com/search?q=factory_girl
+* "Stack overflow - factory_bot":https://stackoverflow.com/search?q=factory_bot
 * "RDocs":http://rdoc.info/projects/thoughtbot/factory_bot
 * "Issues":http://github.com/thoughtbot/factory_bot/issues
