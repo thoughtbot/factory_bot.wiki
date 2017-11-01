@@ -1,13 +1,13 @@
 h2. Rails 3 Installation:
 
-See the [[factory_girl_rails|https://github.com/thoughtbot/factory_girl_rails]] repo [[README|https://github.com/thoughtbot/factory_girl_rails/blob/master/README.md]].
+See the [[factory_bot_rails|https://github.com/thoughtbot/factory_bot_rails]] repo [[README|https://github.com/thoughtbot/factory_bot_rails/blob/master/README.md]].
 
 h2. Rails 2 Installation:
 
 Installation is a snap (for Rails, you'll want to add this in config/environments/test.rb):
 
 <pre>
-config.gem "factory_girl"
+config.gem "factory_bot"
 </pre>
 
 Then:
@@ -22,8 +22,8 @@ h2. Sinatra Intallation
 If you're using rspec, add to spec/spec_helper.rb
 
 <pre>
-FactoryGirl.definition_file_paths = %w{./factories ./test/factories ./spec/factories}
-FactoryGirl.find_definitions
+FactoryBot.definition_file_paths = %w{./factories ./test/factories ./spec/factories}
+FactoryBot.find_definitions
 </pre>
 
 
@@ -32,14 +32,14 @@ h2. Padrino Installation
 If you're using rspec, add to spec/spec_helper.rb
 
 <pre>
-FactoryGirl.definition_file_paths = [
+FactoryBot.definition_file_paths = [
     File.join(Padrino.root, 'factories'),
     File.join(Padrino.root, 'test', 'factories'),
     File.join(Padrino.root, 'spec', 'factories')
 ]
-FactoryGirl.find_definitions
+FactoryBot.find_definitions
 </pre>
 
 h2. JRuby Installation
 
-FactoryGirl requires ruby 1.9 compatibility mode.
+FactoryBot requires ruby 1.9 compatibility mode.
