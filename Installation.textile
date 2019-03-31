@@ -17,7 +17,7 @@ rake gems:install RAILS_ENV=test
 rake gems:unpack RAILS_ENV=test
 </pre>
 
-h2. Sinatra Intallation
+h2. Sinatra Installation
 
 If you're using rspec, add to spec/spec_helper.rb
 
