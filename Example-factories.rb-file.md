@@ -23,7 +23,7 @@ FactoryBot.define do
     end
 
     factory :article_with_comments do
-      ignore do
+      transient do
         comments_count { 3 }
       end
 
