@@ -8,15 +8,14 @@ FactoryBot.define do
   factory :user do
     name { "Regular Doe" }
 
-    trait(:male)   { gender { "Male" } }
-    trait(:female) { gender { "Female" } }
+    trait(:young) { dob { 5.days.ago } }
+    trait(:adult) { dob { 26.years.ago } }
     trait(:admin)  { admin { true } }
   end
 
   factory :article do
     sequence(:title) { |n| "Title #{n}" }
     comments_allowed { false }
-    styles           { "styles here" }
 
     factory :unpublished_article do
       published { false }
@@ -24,25 +23,24 @@ FactoryBot.define do
 
     factory :article_with_comments do
       transient do
-        comments_count { 3 }
+        comments_count { 1 }
       end
 
       after(:create) do |article, evaluator|
-        FactoryBot.create_list(:comment, evaluator.comments_count, :article => article)
+        FactoryBot.create_list(:comment, evaluator.comments_count, article: article)
       end
     end
   end
 
   factory :page do
     sequence(:title) { |n| "Page #{n}" }
-    body             { Forgery::LoremIpsum.paragraphs(5) }
-    styles           { "styles here" }
+    body             { "Hello, world!" }
   end
 
   factory :comment do
     article
     email
-    body { Forgery::LoremIpsum.sentence }
+    body { "This is a brilliant post!" }
     full_name { "Commenter Bob" }
   end
 end
