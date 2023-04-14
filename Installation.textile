@@ -1,4 +1,4 @@
-h2. Rails 3 Installation:
+h2. Rails 3+ Installation:
 
 See the [[factory_bot_rails|https://github.com/thoughtbot/factory_bot_rails]] repo [[README|https://github.com/thoughtbot/factory_bot_rails/blob/master/README.md]].
 
