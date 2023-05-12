@@ -2,7 +2,17 @@
 
 factory_bot allows you to quickly define prototypes for each of your models and ask for instances with properties that are important to the test at hand.
 
-h2. Documentation
+h2. Integrations
+
+- [[Integration: Cucumber]]
+- [[Integration: Minitest]]
+- [[Integration: minitest rails]]
+- [[Integration: Minitest::Spec]]
+- [[Integration: RSpec]]
+- [[Integration: Spinach]]
+- [[Integration: Test::Unit]]
+
+h2. Other contributed documentation
 
 * [[Usage]]
 * [[Installation]]
@@ -11,12 +21,11 @@ h2. Documentation
 * "factory_girl Cheat Sheet":http://cheat.errtheblog.com/s/factory_girl [Deprecated syntax]
 * "Factory Bot Cheat Sheet":https://github.com/brennovich/cheat-ruby-sheets/blob/master/factory_bot.md [New Syntax]
 * [[Helpful Links]]
-* [[How factory_bot interacts with ActiveRecord]]
 * [[Testing all Factories (with RSpec)]]
 
 h2. Resources
 
 * "Stack overflow - factory_girl":https://stackoverflow.com/search?q=factory_girl
 * "Stack overflow - factory_bot":https://stackoverflow.com/search?q=factory_bot
-* "RDocs":http://rdoc.info/projects/thoughtbot/factory_bot
+* "RDoc":http://rdoc.info/projects/thoughtbot/factory_bot
 * "Issues":http://github.com/thoughtbot/factory_bot/issues
