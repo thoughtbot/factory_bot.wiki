@@ -2,6 +2,8 @@
 
 factory_bot allows you to quickly define prototypes for each of your models and ask for instances with properties that are important to the test at hand.
 
+This wiki is dedicated to third-party integrations. The hope is that by having something easy and quick to modify, library authors and their users can keep these docs up-to-date.
+
 h2. Integrations
 
 - [[Integration: Cucumber]]
