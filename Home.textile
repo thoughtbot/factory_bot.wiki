@@ -27,7 +27,6 @@ h2. Other contributed documentation
 * [[Installation]]
 * "Getting Started":https://github.com/thoughtbot/factory_bot/blob/master/GETTING_STARTED.md
 * "Example factories.rb file":https://github.com/thoughtbot/factory_bot/wiki/Example-factories.rb-file
-* "factory_girl Cheat Sheet":http://cheat.errtheblog.com/s/factory_girl [Deprecated syntax]
-* "Factory Bot Cheat Sheet":https://github.com/brennovich/cheat-ruby-sheets/blob/master/factory_bot.md [New Syntax]
+* "Factory Bot Cheat Sheet":https://github.com/brennovich/cheat-ruby-sheets/blob/master/factory_bot.md
 * [[Helpful Links]]
 * [[Testing all Factories (with RSpec)]]
