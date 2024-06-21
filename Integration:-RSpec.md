@@ -37,4 +37,4 @@ end
 
 ## `find_definitions`
 
-The `factory_bot-rails` library will automatically find and load factory definitions during test runs by hooking into Rails loaders. Outside of Rails, you need to do that manually.
+The `factory_bot_rails` library will automatically find and load factory definitions during test runs by hooking into Rails loaders. Outside of Rails, you need to do that manually.
