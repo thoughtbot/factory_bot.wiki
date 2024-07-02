@@ -1,5 +1,5 @@
 ```ruby
-class Minitest::Unit::TestCase
+class Minitest::Test
   include FactoryBot::Syntax::Methods
 end
 ```
